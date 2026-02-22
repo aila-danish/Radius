@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Radius — Your News Dashboard</title>
+  <link rel="stylesheet" href="newtab.css" />
+  <script src="theme-init.js"></script>
+</head>
+<body>
+  <div class="bg-circles" aria-hidden="true">
+    <svg class="bg-svg" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="720" cy="450" r="600" fill="none" stroke="var(--ring-bg)" stroke-width="1"/>
+      <circle cx="720" cy="450" r="480" fill="none" stroke="var(--ring-bg)" stroke-width="1"/>
+      <circle cx="720" cy="450" r="360" fill="none" stroke="var(--ring-bg)" stroke-width="1"/>
+      <circle cx="720" cy="450" r="240" fill="none" stroke="var(--ring-bg)" stroke-width="1"/>
+      <circle cx="720" cy="450" r="120" fill="none" stroke="var(--ring-bg)" stroke-width="1"/>
+    </svg>
+  </div>
+
+  <header class="header">
+    <div class="header-left">
+      <span class="wordmark">Radius</span>
+    </div>
+    <div class="header-right">
+      <div class="header-score" id="headerScore"></div>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+        <svg class="icon-sun" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="8" cy="8" r="3.5" stroke="currentColor" stroke-width="1.5"/><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3.05 3.05l1.41 1.41M11.54 11.54l1.41 1.41M3.05 12.95l1.41-1.41M11.54 4.46l1.41-1.41" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        <svg class="icon-moon" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M13.36 10.05A6 6 0 015.95 2.64 6 6 0 1013.36 10.05z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main class="dashboard" id="dashboard"></main>
+
+  <script type="module" src="newtab.js"></script>
+</body>
+</html>
