@@ -9,7 +9,7 @@
  * comparisons) and retry with backoff to handle rate limits.
  */
 
-const GEMINI_API_KEY = "AIzaSyCpZNMluZIdTbFoSkUdNpF_0_UuHHQ4E7k";
+const GEMINI_API_KEY = "YOUR_GEMINI_API_KEY_HERE";
 const GEMINI_ENDPOINT = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=${GEMINI_API_KEY}`;
 
 const RECS_CACHE_KEY = "radius_gemini_recs_cache";

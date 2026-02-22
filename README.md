@@ -94,7 +94,13 @@ Radius/
 
 ## Configuration
 
-The Gemini API key is included for demonstration. For production use, replace it in `gemini.js` with your own key from [Google AI Studio](https://aistudio.google.com/).
+Radius uses the Gemini 2.0 Flash API for personalised recommendations and narrative comparison. To enable these features:
+
+1. Get a free API key from [Google AI Studio](https://aistudio.google.com/)
+2. Open `gemini.js`
+3. Replace `YOUR_GEMINI_API_KEY_HERE` with your key
+
+The extension works without a key — the dashboard, scoring, overlay analysis, and all other features run fully offline. Only the "Recommended Reading" and "Compare Coverage" features require the API.
 
 ## License
 
